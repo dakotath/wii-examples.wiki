@@ -12,6 +12,11 @@ About Examples:
 * [Threading Examples](#threading-examples)
 
 # Audio Examples
+## MOD Player
+TODO: Write this
+## MP3 Player
+TODO: Write this
+## OGG Player
 TODO: Write this
 
 # Cryptographic Examples
